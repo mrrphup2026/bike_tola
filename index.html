@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bike Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+ 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+ 
+  <nav style="background-color:rgb(156, 155, 155)" class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">BIKE Shop</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="menu" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Bikes</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item">
+  <a class="nav-link" href="#" onclick="login()">Login</a>
+</li>
+
+      </ul>
+    </div>
+    <form class="d-flex ms-3">
+  <input id="searchInput" class="form-control" type="search" placeholder="Search bike">
+</form>
+
+  </div>
+</nav>
+</form>
+<!-- ===== HERO ===== -->
+<section style="margin: top 2px;" id="home" class="hero">
+  <div class="container text-center text-white">
+    <h1 style="position: sticky;" class="display-4 fw-bold">Best Bike Shop</h1>
+    <p style="position: sticky;">Mountain • Road • Electric Bikes</p>
+    <a style="position: sticky;" href="#products" class="btn btn-warning btn-lg">Shop Now</a>
+  </div>
+</section>
+
+<!-- ===== PRODUCTS1 ===== -->
+<section id="products" class="bg-light py-5">
+  <div class="card product-card" data-name="Mountain Pro">
+  <div class="container">
+    <h3 style="font-size: 18px;" class="text-center mb-4">Simply Buy Your Bike Online</h3>
+   <p style="font-size: 10px;"> Cycling is healthy, reduces everyday stress instantly and is also a really eco-friendly and modern way of getting around in the city, in the countryside and off-road. And the BIKE24 online shop has the right bike for you. Our range covers bikes from big-name manufacturers for many different requirements. From children’s bikes and city bikes to high-end bikes, you can buy the bike that suits you here, hassle-free. And the wide choice of women’s and men’s bikes means that dreams of an individual or unusual bike can also come true. Read more.</p>
+     <h4 style="margin-top: 8px;font-size: 15px;">Our top sellers</h4>
+    <div style="margin-top: 2px;" class="row g-4">
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img  width="50px" src="https://static.wixstatic.com/media/93388b_8494d94da11a4613b5ffb358e15483da~mv2.jpg/v1/crop/x_514,y_0,w_7371,h_5700/fill/w_260,h_174,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mamba-CEEPO-2026-Side-View.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Mountain Pro</h6>
+            <p>820$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfNT_iW5KFzDV-EQl0zwrrgTtW0CsuxO4A1A&s" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Road Speed</h6>
+            <p>820$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://media.karousell.com/media/photos/products/2021/11/15/ceepo_mambar_road_bike_1636967349_e0b39a39_progressive" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Electric X</h6>
+            <p>1400$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://bike-test.com/wp-content/uploads/2022/12/23_150-2.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>City Bike</h6>
+            <p>430$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+ <div style="margin-top: 2px;" class="row g-4">
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img  src="https://static.wixstatic.com/media/93388b_8494d94da11a4613b5ffb358e15483da~mv2.jpg/v1/crop/x_514,y_0,w_7371,h_5700/fill/w_260,h_174,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mamba-CEEPO-2026-Side-View.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Mountain Pro</h6>
+            <p>420$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfNT_iW5KFzDV-EQl0zwrrgTtW0CsuxO4A1A&s" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Road Speed</h6>
+            <p>920$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://media.karousell.com/media/photos/products/2021/11/15/ceepo_mambar_road_bike_1636967349_e0b39a39_progressive" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Electric X</h6>
+            <p>100$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://bike-test.com/wp-content/uploads/2022/12/23_150-2.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>City Bike</h6>
+            <p>430$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+     <div style="margin-top: 2px;" class="row g-4">
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img  src="https://static.wixstatic.com/media/93388b_8494d94da11a4613b5ffb358e15483da~mv2.jpg/v1/crop/x_514,y_0,w_7371,h_5700/fill/w_260,h_174,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mamba-CEEPO-2026-Side-View.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Mountain Pro</h6>
+            <p>820$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfNT_iW5KFzDV-EQl0zwrrgTtW0CsuxO4A1A&s" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Road Speed</h6>
+            <p>820$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://media.karousell.com/media/photos/products/2021/11/15/ceepo_mambar_road_bike_1636967349_e0b39a39_progressive" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Electric X</h6>
+            <p>1100$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://bike-test.com/wp-content/uploads/2022/12/23_150-2.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>City Bike</h6>
+            <p>430$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+     <div style="margin-top: 2px;" class="row g-4">
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img  src="https://static.wixstatic.com/media/93388b_8494d94da11a4613b5ffb358e15483da~mv2.jpg/v1/crop/x_514,y_0,w_7371,h_5700/fill/w_260,h_174,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mamba-CEEPO-2026-Side-View.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Mountain Pro</h6>
+            <p>820$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfNT_iW5KFzDV-EQl0zwrrgTtW0CsuxO4A1A&s" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Road Speed</h6>
+            <p>820$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://media.karousell.com/media/photos/products/2021/11/15/ceepo_mambar_road_bike_1636967349_e0b39a39_progressive" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Electric X</h6>
+            <p>1100$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://bike-test.com/wp-content/uploads/2022/12/23_150-2.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>City Bike</h6>
+            <p>430$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+ <div style="margin-top: 2px;" class="row g-4">
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img  src="https://static.wixstatic.com/media/93388b_8494d94da11a4613b5ffb358e15483da~mv2.jpg/v1/crop/x_514,y_0,w_7371,h_5700/fill/w_260,h_174,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Mamba-CEEPO-2026-Side-View.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Mountain Pro</h6>
+            <p>820$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfNT_iW5KFzDV-EQl0zwrrgTtW0CsuxO4A1A&s" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Road Speed</h6>
+            <p>820$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://media.karousell.com/media/photos/products/2021/11/15/ceepo_mambar_road_bike_1636967349_e0b39a39_progressive" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Electric X</h6>
+            <p>1100$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://bike-test.com/wp-content/uploads/2022/12/23_150-2.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>City Bike</h6>
+            <p>430$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== PRODUCTS3 ===== -->
+<section id="products" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center mb-4"></h2>
+    <div class="row g-4">
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://image.made-in-china.com/391f0j00HEGorQyCnwkA/Fat-Tire-Rear-Drive-750W-Mountain-Ebike-in-Stock.webp" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Mountain Pro</h6>
+            <p>550$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://cdn.shopify.com/s/files/1/0847/4066/9732/files/2024_PREMIER_24_XC_DISC-676614.jpg?v=1726301802" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Road Speed</h6>
+            <p>120$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://crooze.com.au/cdn/shop/files/S20_Alu_Profile.webp?v=1761269620&width=1500" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>Electric X</h6>
+            <p>130$</p>
+            <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="https://d2j6dbq0eux0bg.cloudfront.net/images/15579155/4872100285.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h6>City Bike</h6>
+            <p>450$</p>
+             <button style="background-color: blue;border:none;" class="btn btn-dark" onclick="buy()">Buy</button>
+            <!-- <button onclick="buy('Mountain Pro', 820)">Buy</button> -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> 
+<!-- ===== CATEGORIES ===== -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Bike Categories</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card text-center">
+          <img  src="https://whytebikes.com/cdn/shop/collections/Friston_Front_720x.jpg?v=1751987902" class="card-img-top">
+          <div class="card-body">
+            <h5>Mountain Bikes</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-center">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZVEHGAYx9L5lDiwGnQrNl9OyP-Yd4UFRMgw&s" class="card-img-top">
+          <div class="card-body">
+            <h5>Road Bikes</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-center">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL5XygsWNxTAWC1G4yi4W6GShBsXAnNZJGUQ&s" class="card-img-top">
+          <div class="card-body">
+            <h5>Electric Bikes</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Our Services</h2>
+    <div class="row text-center">
+      <div class="col-md-4">
+        <h5>🔧 Repair</h5>
+        <p>Professional bike repair service</p>
+      </div>
+      <div class="col-md-4">
+        <h5>🛒 Accessories</h5>
+        <p>Helmets, lights, locks</p>
+      </div>
+      <div class="col-md-4">
+        <h5>🚚 Delivery</h5>
+        <p>Fast & safe delivery</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="bg-dark text-white py-5">
+  <div class="container text-center">
+    <h2>About Us</h2>
+    <p>We are the best bike shop with quality bikes and professional service.</p>
+  </div>
+</section>
+
+<footer style="background-color: blue;" class=" text-white text-center p-3">
+  © 2025 BikeShop | All Rights Reserved
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="/srrt.js"></script>
+</body>
+]
+<script>
+ function buy() {
+  alert("Product added to cart!");
+}
+document.getElementById("searchInput").addEventListener("keyup", function () {
+  let value = this.value.toLowerCase();
+  let products = document.querySelectorAll(".product-card");
+
+  products.forEach(card => {
+    let name = card.getAttribute("data-name").toLowerCase();
+    card.parentElement.style.display =
+      name.includes(value) ? "block" : "none";
+  });
+});
+let users = JSON.parse(localStorage.getItem("users")) || [];
+
+function login() {
+  let username = prompt("Enter username:");
+
+  if (!username) return;
+
+  let user = users.find(u => u.name === username);
+
+  if (!user) {
+    user = { name: username, cart: [] };
+    users.push(user);
+    localStorage.setItem("users", JSON.stringify(users));
+  }
+
+  localStorage.setItem("currentUser", JSON.stringify(user));
+  alert("Welcome " + username);
+}
+function buy(name, price) {
+  let user = JSON.parse(localStorage.getItem("currentUser"));
+
+  if (!user) {
+    alert("Please login first");
+    return;
+  }
+
+  user.cart.push({
+    product: name,
+    price: price
+  });
+
+  let users = JSON.parse(localStorage.getItem("users"));
+  users = users.map(u => u.name === user.name ? user : u);
+
+  localStorage.setItem("users", JSON.stringify(users));
+  localStorage.setItem("currentUser", JSON.stringify(user));
+  alert(name + " added to cart!");
+}
+users = [
+  {
+    name: "Ali",
+    cart: [
+      { product: "Mountain Pro", price: 820 },
+      { product: "City Bike", price: 430 }
+    ]
+  }
+]
+</script>
+</html>
